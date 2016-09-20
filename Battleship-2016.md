@@ -40,6 +40,15 @@ In the next screen the user is required place all the ships at whatever position
 After placing all the ships in the desired position the user can begin playing the game. The user should pick a position on the board of the computer by clicking on it. If there is a ship placed on the selected location, flames will appear from the selected location and a message will appear saying that the enemy ship has been hit. This can be seen by the images shown below: -
 [[images/4.png]]
 
+The next images shows how the 2 board looks like after many of the ships have been destroyed.
+[[images/5.png]]
+
+Once all the ships have been destroyed the game ends. The next image shows the screen when the user has lost.
+[[images/6.png]]
+
+The next screen is shows the users score and gives the user the option to play again.
+[[images/7.png]]
+
 #User Interface#
 [[images/a.png]]
 Figure 1 shows how the battleship board displays at the beginning of the game. Before play begins, the player must arrange his or her ships on the board. Each ship occupies a number of consecutive squares on the board. In here the player plays this game against the computer. The types and numbers of ships allowed are the same for each player.
