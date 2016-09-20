@@ -41,6 +41,8 @@ After placing all the ships in the desired position the user can begin playing t
 [[images/4.png]]
 
 #User Interface#
+[[images/a.png]]
+Figure 1 shows how the battleship board displays at the beginning of the game. Before play begins, the player must arrange his or her ships on the board. Each ship occupies a number of consecutive squares on the board. In here the player plays this game against the computer. The types and numbers of ships allowed are the same for each player.
 
 #Gameplay#
 
