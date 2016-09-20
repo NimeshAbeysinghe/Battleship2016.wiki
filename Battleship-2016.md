@@ -28,7 +28,7 @@ Student ID : 4332423
 
 #Game Screens and Flow#
 
-#User Inerface#
+#User Interface#
 
 #Gameplay#
 
