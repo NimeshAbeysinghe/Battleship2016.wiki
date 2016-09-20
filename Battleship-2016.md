@@ -28,6 +28,8 @@ Student ID : 4332423
 
 #Game Screens and Flow#
 
+The Game screens and flow of the battleship game is relatively simple and can be described by the example below:-
+
 #User Interface#
 
 #Gameplay#
