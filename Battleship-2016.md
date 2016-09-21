@@ -93,3 +93,7 @@ When we won the game, the message pops up saying that we have won the game. As u
 -Sound 
 
 #Overview#
+The game virtually simulates the traditional Battleship game. The opponents, either; 2 online players, or one player VS the software has to battle on a game board. 
+[IMG]
+Each player will use a 10 by 10 virtual grid which allows the player to initially place there ships. The player will receive 5 ships initially, to be placed on the game board according to his/her preference. 
+The opponents will not be able to see each other’s battle ship positions and will have to predict and attack by clicking one of the squares on grid. An animation will be given if attacked. The sound effect is of battleship artillery explosions. 
