@@ -85,6 +85,56 @@ When we won the game, the message pops up saying that we have won the game. As u
  
 #Gameplay#
 
+## *Description*
+Each gameplay can vary according to the version of the game, but the common practice is to have 5 ships of different sizes. And each player has to secretly place their own ships in a grid of 10x10 squares. 
+
+##Sizes:
+* Aircraft-carrier 5 squares 
+* Battleship 4 squares
+* Submarine 3 squares
+* Destroyer 3 squares
+* Patrol boat 2 squares
+   
+The Battleship game board includes two grids, each one on inside surface. 
+
+##Setting up the game 
+* Step 01: The two opponents sit in front of each other (facing each other) with the grids in front of them. The ships should be placed down on the lower grid so that neither of the players can see each other’s grid. 
+* Step 02: Place the 5 ships on your grid. 
+##Rules for placing ships: 
+All five ships should be placed on the grid. 
+Ships can be set vertically or horizontally, however not diagonally. 
+Ships should be placed completely on the grid. 
+Ships should not be overlapped. 
+Once the game is started, the position of the ships cannot be changed. 
+* Step 03: Decide which player is starting first. If the players don’t decide, flip a coin and choose the player to begin the game. 
+
+##Playing the Game 
+* Step 01: Use the upper grid of the box to call out the location in letter-number co-ordinate system with the letter on the left and the number on top. For example, A-1, D-6 etc. 
+* Step 02: When the player calls out the location where she/he will shoot, the opponent player will check for the same position in his grid. Then the opponent player will respond to it as follows.
+
+  If it is an empty position without any ships, it’s known as a “Miss”.
+
+  If it is a position where a ship is occupied, it’s known as a “Hit”. 
+
+  If it’s a ‘Hit’, the player should announce which ship was hit and a red peg should be inserted to the place where it was shot while the opponent player inserts a red peg into his/her lower grid. 
+
+  If the player misses a shot, a white peg should be inserted into the upper right corner of the grid and opponent player should also insert a white peg into that same location of his/her lower grid. 
+The moment all the holes are filled up with red pegs, then, it is known as a “sink”. As soon as this happens, the player should announce which ship has been sunk. 
+
+##Choosing the winner 
+The player who is able to sink all 5 ships of the opponent player first, wins the game! 
+
 #Assets#
+-Graphics
+
+-Animation
+
+-Sound 
 
 #Overview#
+The game virtually simulates the traditional Battleship game. The opponents, either; 2 online players, or one player VS the software has to battle on a game board. 
+
+[IMG]
+
+Each player will use a 10 by 10 virtual grid which allows the player to initially place there ships. The player will receive 5 ships initially, to be placed on the game board according to his/her preference. 
+The opponents will not be able to see each other’s battle ship positions and will have to predict and attack by clicking one of the squares on grid. An animation will be given if attacked. The sound effect is of battleship artillery explosions. 
