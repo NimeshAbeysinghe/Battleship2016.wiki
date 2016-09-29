@@ -15,3 +15,9 @@
 * Cannot start the game sometimes. For example the game can be start only when the smallest ship is selected.
 * Messages given at the bottom are not always correct.
 * High Scores of the user are not saved and will be removed after the game.
+
+#Unused Codes and files
+* Swinburne Logo is not used
+* Miscellaneous layouts are not used
+* Effects such as explosion and splash sprites have not been used
+* Loose.wav sound is not been used even through the file is there.
