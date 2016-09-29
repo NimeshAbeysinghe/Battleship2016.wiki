@@ -4,7 +4,7 @@ Project Wiki for the Battleship
 
 ###Ideas
 
-Currently we can play the game only by using the Mouse. Instead of using mouse, we can set this game to be able to control by using key board as well. As an example, we can choose the ships by using Tab key and enter to place the ship on the grid. We can use arrow keys to move the ship inside the grid. 
+Currently we can play the game only by using the Mouse. Instead of using mouse, we can set this game to be able to control by using key board as well. As an example, the player can choose the ships by using Tab key and enter to place the ship on the grid, the player can use arrow keys to move the ship inside the grid. 
 
 ###Extensions
 
