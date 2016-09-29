@@ -18,6 +18,18 @@ An option to change the background of the game can also be created.
 
 I searched phrases TODO, BUG and FIXME in all the files in the source code.But could not able to find a result of these phrases. 
 
+#Coding Standards
+
+The coding standards that will be used for this project are the same coding standards as the standards used for programming in C#. Some of the coding conventions for C# are as follows:-
+
+* do use PascalCasing for class names and method names.
+* do use camelCasing for method arguments and local variables.
+* do use predefined type names instead of system type names like Int16, Single, UInt64, etc
+* do use implicit type var for local variable declarations. Exception: primitive types (int, string, double, etc) use predefined names.
+
+The full coding list of coding standards for C# can e found in the link below
+[C# Coding Conventions](https://msdn.microsoft.com/en-us/library/ff926074.aspx)
+
 ###FIle Description
 DeploymentController  - Deals with the players actions relating to the deployment of their ships.
 DiscoveryController - The battle phase is handled by the DiscoveryController. 
